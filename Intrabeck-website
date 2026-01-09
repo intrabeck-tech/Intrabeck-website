@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intrabeck Multi-Purpose Services - Water Purification</title>
+<!-- Facebook Pixel snippet -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'YOUR_PIXEL_ID'); 
+  fbq('track', 'PageView');
+</script>
+<!-- End Facebook Pixel -->
+<style>
+  body{font-family:Arial,sans-serif;margin:0;padding:0;color:#333;}
+  header{background:#0056b3;color:#fff;padding:30px 20px;text-align:center;}
+  header h1{margin:0;font-size:2.5em;}
+  header p{margin:10px 0 0;font-size:1.2em;}
+  header button{margin-top:15px;background:#ff7f50;color:#fff;border:none;padding:10px 20px;font-size:1em;border-radius:5px;cursor:pointer;}
+  section{padding:50px 20px;max-width:1200px;margin:auto;}
+  h2{color:#0056b3;margin-bottom:20px;text-align:center;}
+  .services{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+  .service{flex:1 1 45%;background:#f1f1f1;padding:20px;border-radius:8px;text-align:center;}
+  .gallery{display:flex;flex-wrap:wrap;gap:15px;justify-content:center;}
+  .gallery img{width:300px;height:auto;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.2);}
+  .contact{background:#0056b3;color:#fff;padding:50px 20px;text-align:center;border-radius:8px;margin-top:30px;}
+  .contact input, .contact textarea{width:100%;padding:10px;margin:10px 0;border-radius:5px;border:none;font-size:1em;}
+  .contact button{background:#ff7f50;color:#fff;border:none;padding:12px 25px;border-radius:5px;cursor:pointer;font-size:1em;}
+  footer{text-align:center;padding:20px;background:#eee;margin-top:30px;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Intrabeck Multi-Purpose Services</h1>
+  <p>Professional Water Purification Installation Across Nigeria</p>
+  <button onclick="document.getElementById('contact').scrollIntoView()">Get Your Free Quote Now</button>
+</header>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service"><h3>Water Purification</h3><p>State-of-the-art purification systems for all facility sizes.</p></div>
+    <div class="service"><h3>Storage Tanks</h3><p>Durable tanks to store clean water safely.</p></div>
+    <div class="service"><h3>Rinsing Stations</h3><p>Hygienic rinsing stations for bottling and distribution.</p></div>
+    <div class="service"><h3>Bottling Machines</h3><p>Automated bottling & filling systems for commercial needs.</p></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="your-image1.jpg" alt="Installation 1">
+    <img src="your-image2.jpg" alt="Installation 2">
+    <img src="your-image3.jpg" alt="Installation 3">
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Request a Free Quote</h2>
+  <p>Fill out the form below and our team will get back to you immediately!</p>
+  <form action="mailto:Intrabeck@gmail.com" method="post" enctype="text/plain" onsubmit="fbq('track', 'Lead');">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="phone" placeholder="Your Phone / WhatsApp" required>
+    <textarea name="message" rows="5" placeholder="Message / Requirements" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p>📞 WhatsApp / Call: +234 701 847 2742</p>
+  <p>📧 Email: Intrabeck@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Intrabeck Multi-Purpose Services. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
